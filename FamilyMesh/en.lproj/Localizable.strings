@@ -1,0 +1,393 @@
+/* Locale: English (bundled) */
+"app_brand_ax" = "Katzen Chat";
+
+"settings_title" = "Settings";
+"settings_section_general" = "General";
+"settings_section_relay" = "Relay";
+"settings_section_profile" = "Profile";
+"settings_section_threat_mode" = "Privacy & Threat Mode";
+"threat_mode_current_label" = "Current mode";
+"threat_mode_current_housecat" = "Housecat — no on-disk encryption";
+"threat_mode_current_indoor_outdoor" = "Indoor/Outdoor — auto-unlock encryption";
+"threat_mode_current_feral" = "Feral — PIN unlock + duress wipe";
+"threat_mode_relay_min_label" = "Required by your relay";
+"threat_mode_explainer" = "Choose how local data is protected on this device. Your relay can require a higher minimum.";
+"threat_mode_picker_heading" = "Privacy & Threat Mode";
+"threat_mode_required_by_relay" = "Required by your relay:";
+"threat_mode_apply" = "Apply Threat Mode";
+"threat_mode_apply_warning" = "Chat history is preserved across all mode changes. Other devices on this account are unaffected.";
+"threat_mode_apply_done" = "Threat Mode updated.";
+"threat_mode_progress_encrypting" = "Re-encrypting local data… This may take a few seconds.";
+"threat_mode_progress_decrypting" = "Decrypting local data… This may take a few seconds.";
+"threat_mode_progress_rewrapping" = "Re-wrapping the master key… Almost done.";
+"threat_mode_progress_active_elsewhere" = "A Threat Mode transition is already in progress…";
+"threat_mode_progress_waiting_for_sync" = "Waiting for chat history sync to finish…";
+"threat_mode_progress_preparing_database" = "Preparing chat database…";
+"threat_mode_progress_backing_up" = "Backing up existing data…";
+"threat_mode_progress_encrypting_database" = "Re-building chat database…";
+"threat_mode_progress_encrypting_sidecars" = "Re-encrypting configuration files…";
+"threat_mode_progress_saving_secrets" = "Moving saved account data…";
+"threat_mode_progress_saving_key" = "Saving the new encryption key…";
+"threat_mode_progress_reloading" = "Reloading encrypted data…";
+"threat_mode_desc_housecat" = "No on-disk encryption.";
+"threat_mode_desc_indoor_outdoor" = "Auto-unlock with the iOS keychain.";
+"threat_mode_desc_feral" = "PIN unlock with a silent red-code wipe.";
+"threat_mode_err_below_relay_min" = "This mode is below the minimum your relay requires.";
+"threat_mode_err_locked" = "Unlock the app first to change Threat Mode.";
+"threat_mode_err_transition_failed" = "Could not change Threat Mode.";
+"feral_unlock_code_label" = "Unlock code (4–10 digits)";
+"feral_unlock_code_confirm_label" = "Confirm unlock code";
+"feral_red_code_label" = "Red code (4–10 digits)";
+"feral_red_code_confirm_label" = "Confirm red code";
+"feral_signup_title" = "Duress-resistant encryption required";
+"feral_signup_body" = "Your relay requires Feral mode. Choose a 4–10 digit unlock code you will remember, and a different 4–10 digit red code. The red code silently wipes this device if entered.";
+"feral_unlock_code" = "Unlock code";
+"feral_unlock_code_confirm" = "Confirm unlock code";
+"feral_red_code" = "Red code";
+"feral_red_code_confirm" = "Confirm red code";
+"feral_signup_continue" = "Continue";
+"feral_pin_title" = "Unlock FamilyMesh";
+"feral_pin_body" = "Enter your unlock code. The red code behaves like a wrong code from an outsider's view.";
+"feral_pin_submit" = "Unlock";
+"feral_incoming_call_label" = "Incoming call";
+"feral_incoming_call_from" = "Incoming call from %@";
+"feral_pin_push_message_banner" = "New message — enter your PIN to open the app.";
+"feral_err_codes_mismatch" = "Codes do not match.";
+"feral_err_same_codes" = "Unlock and red codes must differ.";
+"feral_err_invalid_length" = "Use 4–10 digits only.";
+"feral_err_wrong_code" = "Incorrect code.";
+"feral_err_setup_failed" = "Could not finish encryption setup.";
+"settings_language" = "Language";
+"language_english" = "English";
+"language_russian" = "Русский";
+
+"done" = "Done";
+"cancel" = "Cancel";
+"yes" = "Yes";
+"close" = "Close";
+"back" = "Back";
+"continue" = "Continue";
+"add" = "Add";
+"remove" = "Remove";
+
+"contact_fallback" = "Contact";
+"group" = "Group";
+"you" = "You";
+"chat" = "Chat";
+"today" = "Today";
+"yesterday" = "Yesterday";
+
+"version_line" = "Version %@";
+
+"calls_toast" = "Meow — calls are still catnapping. Coming soon, cool cat.";
+"incoming_call_title" = "Incoming call";
+"call_accept" = "Accept";
+"call_decline" = "Decline";
+"video_call_ax" = "Start video call";
+
+/* Settings sheet */
+"about_section" = "About";
+"app_version_label" = "App version";
+"fingerprint_label" = "Fingerprint";
+"dash_placeholder" = "—";
+"push_section" = "Push notifications";
+
+"relay_section" = "Relay";
+"primary_relay_placeholder" = "Primary relay URL";
+"fallback_relays_placeholder" = "Fallback relay URLs (one per line)";
+"relay_probe_timeout_placeholder" = "Relay probe timeout (seconds)";
+"relay_retries_placeholder" = "Relay retries before failover";
+"save_relay_urls" = "Save relay URLs";
+"test_relay" = "Test relay";
+"relay_version" = "Relay version";
+"relay_section_footer_fallbacks" = "If the primary host is unreachable, the app tries each fallback in order. After sign-in, GET /relays merges in every URL from the relay’s mesh roster.";
+"try_order_header" = "Try order (saved)";
+"try_order_footer" = "Primary first, then fallbacks. Matches what sync and sign-in use after merging the server directory.";
+"redownload_history" = "Re-download history from relay";
+"relay_history_hint" = "If chats look empty after an update, the relay may still have ciphertext history.";
+
+"profile_section" = "Profile";
+"display_name_placeholder" = "Display name";
+"choose_profile_photo" = "Choose profile photo";
+"clear_photo" = "Clear photo";
+"save_profile" = "Save profile";
+"profile_footer" = "Your name and photo are shared with contacts via the relay.";
+
+"account_section" = "Account";
+"sign_out" = "Sign out";
+"clear_device_keys" = "Clear device keys & token";
+"reset_device_outline" = "Reset device";
+"reset_device_settings_title" = "Reset this device?";
+"reset_device_settings_body" = "This removes identity, relay session, and local chat data from this phone. You can recover later with your 6-word passphrase.";
+"reset_device" = "Reset device";
+"account_footer" = "Clear removes this device’s keys, relay token, and local chat files.";
+
+/* Chats */
+"open_settings_ax" = "Open settings";
+"open_profile_ax" = "Open profile";
+"open_app_settings_ax" = "App settings";
+"back_to_chats_ax" = "Back to chats";
+"new_chat_ax" = "New chat";
+"sync_ax" = "Sync";
+"new_chat_menu_title" = "New chat";
+"private_chat" = "Private chat";
+"new_group" = "New group";
+"chats_header" = "Chats";
+"relay_min_upgrade_banner_body" = "Your relay now requires a higher minimum Threat Mode than this device is using. Open Settings → Privacy & Threat Mode to upgrade when you are ready.";
+"relay_min_upgrade_open_settings" = "Open Settings";
+"relay_min_upgrade_dismiss" = "Dismiss";
+"message_peer_title" = "Message peer";
+"group_name_placeholder" = "Group name";
+"members_section" = "Members";
+"create" = "Create";
+
+"set_name_in_settings" = "Set your name in Settings";
+
+"waiting_party_title" = "Waiting for others in your party to join.";
+"waiting_party_subtitle" = "When someone else joins your relay, you can start a chat here.";
+"no_chats_title" = "No chats yet";
+"no_chats_subtitle" = "Sync pulls messages from the relay. Start a private chat or create a group.";
+
+"group_button" = "Group";
+"chat_background_set" = "Set chat background…";
+"chat_background_remove" = "Remove background";
+"photo_nav_title" = "Photo";
+
+"pinch_zoom_hint" = "Pinch to zoom. Drag when zoomed. Double tap to reset.";
+"unread_ax" = "Unread messages";
+
+"ownership_transferred_fmt" = "Ownership transferred to %@";
+"group_deleted" = "Group deleted";
+"renamed_to_fmt" = "Renamed to %@";
+
+"read_status" = "Read";
+"sending_to_relay_ax" = "Sending to relay";
+"view_fullsize_photo_ax" = "View full-size photo";
+
+"image_kb_fmt" = "Image · %d KB";
+
+"message_placeholder" = "Message";
+
+"brand_ax" = "Katzen Chat";
+"chats_ax" = "Chats";
+"phone_ax" = "Phone";
+"settings_ax" = "Settings";
+
+"call_history_title" = "Call history";
+"call_history_empty" = "No calls yet.";
+"call_history_close" = "Close";
+"call_history_open_ax" = "Call history";
+"call_direction_outgoing" = "Outgoing";
+"call_direction_incoming" = "Incoming";
+"call_direction_missed" = "Missed";
+"call_duration_minutes_fmt" = "%d min";
+"call_duration_seconds_fmt" = "%d sec";
+
+"owner_line_fmt" = "Owner: %@";
+"owner_section" = "Owner";
+"actions_section" = "Actions";
+
+"change_group_avatar" = "Change avatar…";
+"remove_group_avatar" = "Remove avatar";
+"rename" = "Rename";
+"transfer_ownership" = "Transfer ownership";
+"transfer_ownership_title" = "Transfer ownership";
+"transfer_ownership_confirm_message" = "Would you like to transfer ownership to %@?";
+"add_members_btn" = "Add members…";
+"remove_members_btn" = "Remove members…";
+"delete_group" = "Delete group";
+"leave_group" = "Leave group";
+
+"group_rename_placeholder" = "New name";
+"group_transfer_placeholder" = "Transfer to (full fingerprint)";
+
+"add_members_title" = "Add members";
+"remove_members_title" = "Remove members";
+"no_eligible_members" = "No eligible members";
+"no_removable_members" = "No removable members";
+"no_transfer_candidates" = "There are no other members in this group.";
+
+"no_group_selected" = "No group selected";
+
+"login_welcome_title" = "Welcome to Katzen";
+"login_welcome_tagline" = "Private relay-backed chats for your crew. Only those with invites are allowed.";
+
+"login_finish_profile" = "Finish your profile";
+"login_finish_profile_body" = "You’re signed in on the relay. Continue here to choose the display name and optional photo your contacts will see.";
+"login_continue_profile_setup" = "Continue to profile setup";
+
+"login_join_invite" = "Join With Invite";
+"login_have_account" = "I have an account";
+
+"login_join_section" = "Join With Invite";
+"login_upload_qr_code" = "Upload QR Code";
+"login_scan_qr_code" = "Scan QR Code";
+
+"login_secret_passphrase" = "Secret passphrase";
+
+"login_relay_missing_hint" = "I could not find previously saved relay URLs, please upload an invite QR code or choose a different passphrase";
+"login_enter_passphrase" = "Enter your passphrase";
+
+"login_device_fingerprint" = "Device fingerprint (for your admin)";
+"login_returning_device_hint" = "Returning on this phone? Enter your six words in order (same as your paper backup) to restore keys or reconnect after sign-out.";
+
+"phrase_word_placeholder" = "word1 word2 …";
+
+"login_unlock_passphrase" = "Unlock with passphrase";
+
+"phrase_six_words_intro" = "Six words unlock your account on every device — the master key to this account. Anyone with them can read your messages. Write them on paper, not a screenshot.";
+
+"login_create_passphrase" = "Create a new passphrase";
+"login_restore_passphrase" = "Restore with an existing passphrase";
+
+"phrase_write_down_instructions" = "Write these six words in order. You can select and copy, or use the button below.";
+"copy_passphrase" = "Copy passphrase";
+"phrase_wrote_down_continue" = "I wrote them down — continue";
+
+"phrase_confirm_hint" = "Type or paste the same six words to confirm.";
+"confirm_and_continue" = "Confirm and continue";
+
+"phrase_restore_instructions" = "Enter or paste your words in order, separated by spaces (six words now, or twelve from an older backup).";
+
+"burashka_read_failed" = "Could not read burashka.png";
+"burashka_no_qr" = "Could not find a QR code in burashka.png";
+"passphrase_mismatch_banner" = "The passphrase does not match. Check each word.";
+
+"onboard_title" = "Create your profile";
+"onboard_body_pin" = "Choose a display name and optional picture (shared with contacts via the relay). Then set a local username and password — they unlock this app on this phone only and are not your invite code or secret passphrase.";
+"onboard_body_no_pin" = "Choose a display name and optional picture (shared with contacts via the relay). Your secret passphrase protects your keys; you do not need a separate unlock password here.";
+"onboard_display_name" = "Display name";
+"onboard_choose_picture" = "Choose picture (optional)";
+"onboard_clear_picture" = "Clear picture";
+"onboard_username_hint" = "Local username (3–32: a–z, 0–9, _)";
+"onboard_password_local" = "Local password (min 8 characters)";
+"onboard_confirm_password" = "Confirm password";
+"onboard_relay_invite_toolbar" = "Relay & invite";
+"onboard_password_mismatch" = "Passwords do not match.";
+"onboard_photo_preview_none_ax" = "Profile photo preview, none selected";
+"onboard_photo_preview_ax" = "Profile photo preview";
+
+"unlock_screen_title" = "Unlock";
+"unlock_hint_body" = "This is the PIN stored only on this phone — not your relay invite or secret passphrase. To remove it and start fresh on this device, sign out and use Settings → Clear device keys & token.";
+"unlock_username" = "Username";
+"unlock_password_title" = "Password";
+"unlock_action" = "Unlock";
+"unlock_sign_out" = "Sign out";
+
+/* Notifications / ringtone */
+"settings_section_notifications" = "Notifications";
+"incoming_call_ringtone_label" = "Incoming call ringtone";
+"ringtone_silent" = "Silent (no ring)";
+"ringtone_classic" = "Classic (system default)";
+"ringtone_harbor_swing" = "Harbor Swing";
+"ringtone_high_street_jump" = "High Street Jump";
+"ringtone_soundreality_phone" = "Sound Reality Phone";
+"ringtone_pack_023" = "Tone 023";
+"ringtone_pack_029" = "Tone 029";
+"ringtone_pack_030" = "Tone 030";
+"ringtone_pack_031" = "Tone 031";
+"ringtone_pack_037" = "Tone 037";
+"ringtone_pack_088" = "Tone 088";
+"ringtone_pack_091" = "Tone 091";
+"ringtone_clean_mobile_tone_454836" = "Clean mobile tone";
+"ringtone_cutilatk_ringtone_4_387502" = "Cutilatk ringtone 4";
+"ringtone_liecio_classic_ring" = "Liecio classic telephone";
+"ringtone_midnight_on_the_ballroom_floor" = "Midnight on the Ballroom Floor";
+"ringtone_tomcat_night_out" = "The Tomcat's Night Out";
+
+/* LiveKit call */
+"video_call_title" = "Video call";
+"voice_call_title" = "Voice call";
+"call_end" = "End call";
+"call_audio_speaker" = "Speaker";
+"call_audio_phone" = "Phone";
+"call_audio_output_ax" = "Audio output";
+"call_route_picker_ax" = "AirPlay and Bluetooth routes";
+"call_flip_camera_ax" = "Flip camera";
+"call_flip_camera_err" = "Couldn’t switch the camera.";
+"call_mute" = "Mute";
+"call_unmute" = "Unmute";
+"call_video_off" = "Video off";
+"call_video_on" = "Video on";
+"call_minimize" = "Minimize call";
+"call_reopen" = "Return to call";
+"call_connecting" = "Calling…";
+
+/* AppViewModel (runtime banners / sync errors) */
+"vm_apns_register_failed_default" = "Could not register for remote notifications.";
+"vm_apns_no_push_token_fmt" = "Apple did not issue a push token (%@). Use a physical device with Push capability, or check Xcode Signing & Capabilities.";
+"vm_apns_relay_register_fmt" = "Could not register this device for push with the relay: %@. The relay must have APNS_* env set; TestFlight/App Store builds need production APNs (APNS_USE_SANDBOX off).";
+
+"vm_session_revoked_upload_qr" = "Please upload a photo of the QR code from your original invite or a new invite.";
+
+"vm_sync_decrypt_zero_live_fmt" = "Relay returned %@ live envelopes but 0 decrypted for this identity (%@…). This usually means you restored a different passphrase/identity than the one that created those chats.";
+
+"vm_sync_no_relay_history_fmt" = "No relay returned history for this identity (%@…). If you expected old chats here, double-check you restored the exact same 6-word passphrase (and that the relay has RELAY_HISTORY_DAYS enabled).";
+
+"vm_sync_history_disabled_new_device" = "No message history is available from the relay yet (historyDays=0). Set RELAY_HISTORY_DAYS on the relay to enable recovery on new devices.";
+
+"vm_sync_history_disabled_relay" = "Relay history is disabled on this relay (historyDays=0).";
+
+"vm_sync_history_zero_envelopes_fmt" = "Relay history is enabled (historyDays=%@) but returned 0 envelopes for this identity (%@…). This usually means you restored a different passphrase/identity than the one that created the chats.";
+
+"vm_sync_history_decrypt_zero_fmt" = "Relay history returned %@ envelopes (historyDays=%@) but 0 decrypted for this identity (%@…). Most often: wrong passphrase (different fingerprint) or missing peer keys for historical senders.";
+
+"vm_sync_history_load_failed_fmt" = "Could not load message history from the relay (%@). Pull to refresh to try again.";
+
+"vm_invite_unreachable" = "Invite loaded, but we can’t reach any relay from this invite on this network.";
+
+"vm_invite_loaded_primary_fmt" = "Invite loaded. Primary relay: %@";
+
+"vm_setup_passphrase_first" = "Set up your secret passphrase first.";
+"vm_choose_burashka_first" = "Choose burashka.png first.";
+"vm_device_keys_missing" = "Device keys missing. Reinstall or reset is required.";
+
+"vm_error_display_name_required" = "Please enter a display name";
+"vm_error_username_rules" = "Username must be 3–32 characters: letters, numbers, underscores";
+"vm_error_password_short" = "Password must be at least 8 characters";
+"vm_error_password_long" = "Password is too long";
+"vm_error_not_signed_in" = "Not signed in";
+"vm_error_no_local_account" = "No local account";
+"vm_unlock_username_mismatch" = "That username does not match the app PIN saved on this phone. Use the username you created here, or sign out and use Settings → Clear device keys & token to start over on this phone.";
+"vm_unlock_wrong_password" = "Wrong password. Try again, or sign out and use Settings → Clear device keys & token to remove this phone’s saved login.";
+
+"vm_dm_bg_too_large" = "Background image is too large for local storage on this device.";
+"vm_group_bg_owner_only" = "Only the group owner can change the chat background.";
+"vm_group_bg_remote_unsupported" = "Relay does not support remote attachments; cannot sync a group background.";
+"vm_image_too_large_mib_fmt" = "Image too large (max %@ MiB)";
+"vm_group_bg_no_others" = "No other members to share the background with.";
+"vm_encrypted_image_relay_limit" = "Encrypted image exceeds relay limit; use a smaller file.";
+"vm_group_bg_clear_owner_only" = "Only the group owner can clear the chat background.";
+
+"vm_err_unknown_channel" = "Unknown channel";
+"vm_err_no_recipients" = "No recipients";
+"vm_err_group_send_none" = "Could not send to any group members";
+"vm_warn_partial_group_send_fmt" = "Sent to %@ of %@ members (some missing keys)";
+
+"vm_call_need_livekit" = "Voice calls need relay LiveKit (livekitUrl).";
+"vm_call_select_chat" = "Open a chat to start a call.";
+
+"vm_attachment_too_large_mb_fmt" = "Attachment too large (max %@ MB)";
+"vm_relay_url_missing" = "Relay URL missing";
+"vm_encrypted_attach_relay_limit" = "Encrypted attachment exceeds relay limit; try a smaller file.";
+"vm_message_too_large_remote_meta" = "Message too large to send (attachment metadata + caption)";
+"vm_message_too_large_file_caption" = "Message too large to send (attachment + caption)";
+
+"vm_group_no_owner" = "This group has no owner on file";
+"vm_group_rename_owner_only" = "Only the group owner can rename";
+"vm_group_delete_owner_only" = "Only the group owner can delete";
+"vm_cannot_leave_dm" = "Cannot leave a DM";
+"vm_transfer_before_leave" = "Transfer ownership before leaving";
+"vm_group_add_owner_only" = "Only the group owner can add members";
+"vm_group_add_duplicate" = "Choose someone who is not already in this group";
+"vm_group_peer_unknown_hint" = "Unknown peer — open the app on the other device, then pull to refresh peers";
+"vm_group_remove_owner_only" = "Only the group owner can remove members";
+"vm_transfer_before_remove_owner" = "Transfer ownership before removing the owner";
+"vm_group_peer_not_member" = "That peer is not in this group";
+"vm_transfer_owner_only" = "Only the group owner can transfer";
+"vm_transfer_pick_member" = "Choose another member";
+"vm_display_name_empty" = "Display name cannot be empty";
+"save_photo" = "Save";
+"photo_saved" = "Saved to Photos";
+"photo_save_failed" = "Could not save to Photos";
+"copy_message" = "Copy";

@@ -1,0 +1,391 @@
+/* Locale: Russian (bundled) */
+"app_brand_ax" = "Katzen Chat";
+
+"settings_title" = "Настройки";
+"settings_section_general" = "Общее";
+"settings_section_relay" = "Ретранслятор";
+"settings_section_profile" = "Профиль";
+"settings_section_threat_mode" = "Приватность и режим угрозы";
+"feral_signup_title" = "Нужно стойкое к принуждению шифрование";
+"feral_signup_body" = "Ваш ретранслятор требует режим «Дикий». Задайте 4–10 цифр кода разблокировки, который запомните, и другой 4–10 цифр красного кода. Красный код тихо стирает данные на этом устройстве.";
+"feral_unlock_code" = "Код разблокировки";
+"feral_unlock_code_confirm" = "Подтвердите код разблокировки";
+"feral_red_code" = "Красный код";
+"feral_red_code_confirm" = "Подтвердите красный код";
+"feral_signup_continue" = "Продолжить";
+"feral_pin_title" = "Разблокировать FamilyMesh";
+"feral_pin_body" = "Введите код разблокировки. Красный код снаружи выглядит как неверный ввод.";
+"feral_pin_submit" = "Разблокировать";
+"feral_incoming_call_label" = "Входящий звонок";
+"feral_incoming_call_from" = "Входящий звонок от %@";
+"feral_pin_push_message_banner" = "Новое сообщение — введите PIN, чтобы открыть приложение.";
+"feral_err_codes_mismatch" = "Коды не совпадают.";
+"feral_err_same_codes" = "Код разблокировки и красный код должны различаться.";
+"feral_err_invalid_length" = "Нужно 4–10 цифр.";
+"feral_err_wrong_code" = "Неверный код.";
+"feral_err_setup_failed" = "Не удалось завершить настройку шифрования.";
+"threat_mode_current_label" = "Текущий режим";
+"threat_mode_current_housecat" = "Домашний — без шифрования на диске";
+"threat_mode_current_indoor_outdoor" = "Дом/улица — авторазблокировка с шифрованием";
+"threat_mode_current_feral" = "Дикий — PIN-разблокировка и стирание под принуждением";
+"threat_mode_relay_min_label" = "Требование вашего ретранслятора";
+"threat_mode_explainer" = "Выберите, как защищены локальные данные на этом устройстве. Ретранслятор может требовать более высокий минимум.";
+"threat_mode_picker_heading" = "Приватность и режим угрозы";
+"threat_mode_required_by_relay" = "Требуется ретранслятором:";
+"threat_mode_apply" = "Применить режим";
+"threat_mode_apply_warning" = "История чатов сохраняется при любой смене режима. Другие устройства этого аккаунта не пострадают.";
+"threat_mode_apply_done" = "Режим обновлён.";
+"threat_mode_progress_encrypting" = "Шифруем локальные данные… Это может занять несколько секунд.";
+"threat_mode_progress_decrypting" = "Расшифровываем локальные данные… Это может занять несколько секунд.";
+"threat_mode_progress_rewrapping" = "Переоборачиваем мастер-ключ… Почти готово.";
+"threat_mode_progress_active_elsewhere" = "Переход в другой режим уже выполняется…";
+"threat_mode_progress_waiting_for_sync" = "Ждем завершения синхронизации истории чатов…";
+"threat_mode_progress_preparing_database" = "Подготовка базы данных чатов…";
+"threat_mode_progress_backing_up" = "Резервное копирование данных…";
+"threat_mode_progress_encrypting_database" = "Перестройка базы данных чатов…";
+"threat_mode_progress_encrypting_sidecars" = "Перешифровка файлов конфигурации…";
+"threat_mode_progress_saving_secrets" = "Перенос данных аккаунта…";
+"threat_mode_progress_saving_key" = "Сохранение нового ключа шифрования…";
+"threat_mode_progress_reloading" = "Загрузка зашифрованных данных…";
+"threat_mode_desc_housecat" = "Без шифрования на диске.";
+"threat_mode_desc_indoor_outdoor" = "Автоматическая разблокировка через Keychain iOS.";
+"threat_mode_desc_feral" = "PIN-разблокировка с тихим стиранием по красному коду.";
+"threat_mode_err_below_relay_min" = "Этот режим ниже минимума ретранслятора.";
+"threat_mode_err_locked" = "Сначала разблокируйте приложение, чтобы сменить режим.";
+"threat_mode_err_transition_failed" = "Не удалось сменить режим.";
+"feral_unlock_code_label" = "Код разблокировки (4–10 цифр)";
+"feral_unlock_code_confirm_label" = "Подтвердите код разблокировки";
+"feral_red_code_label" = "Красный код (4–10 цифр)";
+"feral_red_code_confirm_label" = "Подтвердите красный код";
+"settings_language" = "Язык";
+"language_english" = "English";
+"language_russian" = "Русский";
+
+"done" = "Готово";
+"cancel" = "Отмена";
+"yes" = "Да";
+"close" = "Закрыть";
+"back" = "Назад";
+"continue" = "Продолжить";
+"add" = "Добавить";
+"remove" = "Удалить";
+
+"contact_fallback" = "Контакт";
+"group" = "Группа";
+"you" = "Вы";
+"chat" = "Чат";
+"today" = "Сегодня";
+"yesterday" = "Вчера";
+
+"version_line" = "Версия %@";
+
+"calls_toast" = "Мяу — звонки ещё дремлют. Скоро, дружище.";
+"incoming_call_title" = "Входящий звонок";
+"call_accept" = "Ответить";
+"call_decline" = "Отклонить";
+"video_call_ax" = "Видеозвонок";
+
+"about_section" = "О приложении";
+"app_version_label" = "Версия приложения";
+"fingerprint_label" = "Отпечаток";
+"dash_placeholder" = "—";
+"push_section" = "Push-уведомления";
+
+"relay_section" = "Ретранслятор";
+"primary_relay_placeholder" = "Основной URL ретранслятора";
+"fallback_relays_placeholder" = "Резервные URL ретрансляторов (по строке)";
+"relay_probe_timeout_placeholder" = "Таймаут проверки (сек.)";
+"relay_retries_placeholder" = "Повторы перед переключением";
+"save_relay_urls" = "Сохранить URL";
+"test_relay" = "Проверить ретранслятор";
+"relay_version" = "Версия ретранслятора";
+"relay_section_footer_fallbacks" = "Если основной недоступен, приложение пробует резервные по порядку. После входа GET /relays добавляет все URL из сетки ретранслятора.";
+"try_order_header" = "Порядок попыток (сохранён)";
+"try_order_footer" = "Сначала основной, затем резервные. Совпадает с тем, что используют синхронизация и вход после слияния каталога с сервера.";
+"redownload_history" = "Скачать историю с ретранслятора снова";
+"relay_history_hint" = "Если чаты пусты после обновления, на ретрансляторе может оставаться зашифрованная история.";
+
+"profile_section" = "Профиль";
+"display_name_placeholder" = "Отображаемое имя";
+"choose_profile_photo" = "Выбрать фото профиля";
+"clear_photo" = "Убрать фото";
+"save_profile" = "Сохранить профиль";
+"profile_footer" = "Имя и фото видны контактам через ретранслятор.";
+
+"account_section" = "Аккаунт";
+"sign_out" = "Выйти";
+"clear_device_keys" = "Стереть ключи устройства и токен";
+"reset_device_outline" = "Сбросить устройство";
+"reset_device_settings_title" = "Сбросить это устройство?";
+"reset_device_settings_body" = "Будут удалены идентичность, сессия ретранслятора и локальные данные чатов на этом телефоне. Позже можно восстановить по 6-словной фразе.";
+"reset_device" = "Сбросить устройство";
+"account_footer" = "Удалит ключи этого устройства, токен ретранслятора и локальные файлы чатов.";
+
+"open_settings_ax" = "Открыть настройки";
+"open_profile_ax" = "Открыть профиль";
+"open_app_settings_ax" = "Настройки приложения";
+"back_to_chats_ax" = "Назад к списку чатов";
+"new_chat_ax" = "Новый чат";
+"sync_ax" = "Синхронизация";
+"new_chat_menu_title" = "Новый чат";
+"private_chat" = "Личный чат";
+"new_group" = "Новая группа";
+"chats_header" = "Чаты";
+"relay_min_upgrade_banner_body" = "Ретранслятор теперь требует более высокий минимальный режим угрозы, чем сейчас на этом устройстве. Когда будете готовы, откройте Настройки → Приватность и режим угрозы.";
+"relay_min_upgrade_open_settings" = "Открыть настройки";
+"relay_min_upgrade_dismiss" = "Скрыть";
+"message_peer_title" = "Написать контакту";
+"group_name_placeholder" = "Название группы";
+"members_section" = "Участники";
+"create" = "Создать";
+
+"set_name_in_settings" = "Задайте имя в настройках";
+
+"waiting_party_title" = "Ждём, пока к вашей команде присоединятся другие.";
+"waiting_party_subtitle" = "Когда кто-то подключится к вашему ретранслятору, можно начать чат здесь.";
+"no_chats_title" = "Пока нет чатов";
+"no_chats_subtitle" = "Синхронизация подтягивает сообщения с ретранслятора. Начните личный чат или создайте группу.";
+
+"group_button" = "Группа";
+"chat_background_set" = "Фон чата…";
+"chat_background_remove" = "Убрать фон";
+"photo_nav_title" = "Фото";
+
+"pinch_zoom_hint" = "Щипок для масштаба. В увеличении перетаскивайте. Двойной тап — сброс.";
+"unread_ax" = "Непрочитанные сообщения";
+
+"ownership_transferred_fmt" = "Владение передано %@";
+"group_deleted" = "Группа удалена";
+"renamed_to_fmt" = "Переименовано в %@";
+
+"read_status" = "Прочитано";
+"sending_to_relay_ax" = "Отправка на ретранслятор";
+"view_fullsize_photo_ax" = "Открыть фото во весь экран";
+
+"image_kb_fmt" = "Изображение · %d КБ";
+
+"message_placeholder" = "Сообщение";
+
+"brand_ax" = "Katzen Chat";
+"chats_ax" = "Чаты";
+"phone_ax" = "Телефон";
+"settings_ax" = "Настройки";
+
+"call_history_title" = "История звонков";
+"call_history_empty" = "Звонков ещё не было.";
+"call_history_close" = "Закрыть";
+"call_history_open_ax" = "История звонков";
+"call_direction_outgoing" = "Исходящий";
+"call_direction_incoming" = "Входящий";
+"call_direction_missed" = "Пропущенный";
+"call_duration_minutes_fmt" = "%d мин";
+"call_duration_seconds_fmt" = "%d сек";
+
+"owner_line_fmt" = "Владелец: %@";
+"owner_section" = "Владелец";
+"actions_section" = "Действия";
+
+"change_group_avatar" = "Изменить аватар…";
+"remove_group_avatar" = "Удалить аватар";
+"rename" = "Переименовать";
+"transfer_ownership" = "Передать владение";
+"transfer_ownership_title" = "Передать владение";
+"transfer_ownership_confirm_message" = "Хотите передать владение пользователю %@?";
+"add_members_btn" = "Добавить участников…";
+"remove_members_btn" = "Удалить участников…";
+"delete_group" = "Удалить группу";
+"leave_group" = "Покинуть группу";
+
+"group_rename_placeholder" = "Новое имя";
+"group_transfer_placeholder" = "Кому передать (полный отпечаток)";
+
+"add_members_title" = "Добавить участников";
+"remove_members_title" = "Удалить участников";
+"no_eligible_members" = "Нет доступных участников";
+"no_removable_members" = "Нет участников для удаления";
+"no_transfer_candidates" = "В этой группе нет других участников.";
+
+"no_group_selected" = "Группа не выбрана";
+
+"login_welcome_title" = "Добро пожаловать в Katzen";
+"login_welcome_tagline" = "Приватные чаты через ретранслятор для ваших близких. Войти могут только те, у кого есть приглашение.";
+
+"login_finish_profile" = "Завершите профиль";
+"login_finish_profile_body" = "Вы вошли на ретранслятор. Укажите здесь имя для контактов и при желании фото.";
+"login_continue_profile_setup" = "Перейти к настройке профиля";
+
+"login_join_invite" = "Войти по приглашению";
+"login_have_account" = "У меня уже есть аккаунт";
+
+"login_join_section" = "Вход по приглашению";
+"login_upload_qr_code" = "Загрузить QR-код";
+"login_scan_qr_code" = "Сканировать QR-код";
+
+"login_secret_passphrase" = "Секретная фраза";
+
+"login_relay_missing_hint" = "Не найдены сохранённые URL ретранслятора — загрузите QR приглашения или выберите другую фразу";
+"login_enter_passphrase" = "Ввести фразу";
+
+"login_device_fingerprint" = "Отпечаток устройства (для администратора)";
+"login_returning_device_hint" = "Возвращаетесь на этом телефоне? Введите шесть слов по порядку (как в бумажной копии), чтобы восстановить ключи или переподключиться после выхода.";
+
+"phrase_word_placeholder" = "слово1 слово2 …";
+
+"login_unlock_passphrase" = "Войти по фразе";
+
+"phrase_six_words_intro" = "Шесть слов открывают доступ к аккаунту на любом устройстве — это главный ключ. Имеющий их может читать сообщения. Запишите на бумаге, без скриншотов.";
+
+"login_create_passphrase" = "Создать новую фразу";
+"login_restore_passphrase" = "Восстановиться по сохранённой фразе";
+
+"phrase_write_down_instructions" = "Запишите эти шесть слов по порядке. Можно выделить и скопировать или кнопку ниже.";
+"copy_passphrase" = "Скопировать фразу";
+"phrase_wrote_down_continue" = "Я записал(а) — продолжить";
+
+"phrase_confirm_hint" = "Введите или вставьте те же шесть слов для подтверждения.";
+"confirm_and_continue" = "Подтвердить и продолжить";
+
+"phrase_restore_instructions" = "Введите или вставьте слова по порядку через пробел (шесть слов сейчас или двенадцать из старой резервной копии).";
+
+"burashka_read_failed" = "Не удалось прочитать burashka.png";
+"burashka_no_qr" = "В burashka.png не найден QR-код";
+"passphrase_mismatch_banner" = "Фраза не совпадает. Проверьте каждое слово.";
+
+"onboard_title" = "Создайте профиль";
+"onboard_body_pin" = "Укажите имя для отображения и при желании фото (видны контактам через ретранслятор). Затем задайте локальное имя и пароль — они нужны только для входа в это приложение на этом телефоне и это не код приглашения и не секретная фраза.";
+"onboard_body_no_pin" = "Укажите имя для отображения и при желании фото (видят контакты через ретранслятор). Вашу секретную фразу защищают ключи; отдельный пароль разблокировки здесь не нужен.";
+"onboard_display_name" = "Отображаемое имя";
+"onboard_choose_picture" = "Выбрать фото (необязательно)";
+"onboard_clear_picture" = "Убрать фото";
+"onboard_username_hint" = "Локальное имя (3–32: a–z, 0–9, _)";
+"onboard_password_local" = "Локальный пароль (мин. 8 символов)";
+"onboard_confirm_password" = "Подтвердите пароль";
+"onboard_relay_invite_toolbar" = "Ретранслятор и приглашение";
+"onboard_password_mismatch" = "Пароли не совпадают.";
+"onboard_photo_preview_none_ax" = "Предпросмотр фото профиля, не выбрано";
+"onboard_photo_preview_ax" = "Предпросмотр фото профиля";
+
+"unlock_screen_title" = "Разблокировка";
+"unlock_hint_body" = "Это PIN только на этом телефоне — не приглашение ретранслятора и не секретная фраза. Чтобы сбросить и начать заново: выйдите и используйте Настройки → Стереть ключи устройства и токен.";
+"unlock_username" = "Имя пользователя";
+"unlock_password_title" = "Пароль";
+"unlock_action" = "Разблокировать";
+"unlock_sign_out" = "Выйти";
+
+/* Notifications / ringtone */
+"settings_section_notifications" = "Уведомления";
+"incoming_call_ringtone_label" = "Мелодия входящего звонка";
+"ringtone_silent" = "Без звука";
+"ringtone_classic" = "Классическая (системная)";
+"ringtone_harbor_swing" = "Harbor Swing";
+"ringtone_high_street_jump" = "High Street Jump";
+"ringtone_soundreality_phone" = "Sound Reality Phone";
+"ringtone_pack_023" = "Мелодия 023";
+"ringtone_pack_029" = "Мелодия 029";
+"ringtone_pack_030" = "Мелодия 030";
+"ringtone_pack_031" = "Мелодия 031";
+"ringtone_pack_037" = "Мелодия 037";
+"ringtone_pack_088" = "Мелодия 088";
+"ringtone_pack_091" = "Мелодия 091";
+"ringtone_clean_mobile_tone_454836" = "Clean mobile tone";
+"ringtone_cutilatk_ringtone_4_387502" = "Cutilatk ringtone 4";
+"ringtone_liecio_classic_ring" = "Liecio classic telephone";
+"ringtone_midnight_on_the_ballroom_floor" = "Midnight on the Ballroom Floor";
+"ringtone_tomcat_night_out" = "The Tomcat's Night Out";
+
+/* LiveKit call */
+"video_call_title" = "Видеозвонок";
+"voice_call_title" = "Голосовой звонок";
+"call_end" = "Завершить";
+"call_audio_speaker" = "Динамик";
+"call_audio_phone" = "Телефон";
+"call_audio_output_ax" = "Вывод звука";
+"call_route_picker_ax" = "AirPlay и Bluetooth";
+"call_flip_camera_ax" = "Переключить камеру";
+"call_flip_camera_err" = "Не удалось переключить камеру.";
+"call_mute" = "Выключить микрофон";
+"call_unmute" = "Включить микрофон";
+"call_video_off" = "Выключить видео";
+"call_video_on" = "Включить видео";
+"call_minimize" = "Свернуть звонок";
+"call_reopen" = "Вернуться к звонку";
+"call_connecting" = "Звонок…";
+
+/* AppViewModel (runtime banners / sync errors) */
+"vm_apns_register_failed_default" = "Не удалось зарегистрироваться для удалённых уведомлений.";
+"vm_apns_no_push_token_fmt" = "Apple не выдал push-токен (%@). Используйте физическое устройство с Push и проверьте подпись и возможности в Xcode.";
+"vm_apns_relay_register_fmt" = "Не удалось зарегистрировать устройство для push на ретрансляторе: %@. На ретрансляторе должны быть заданы переменные APNS_*; для TestFlight/App Store нужны продакшн APNs (APNS_USE_SANDBOX выключен).";
+
+"vm_session_revoked_upload_qr" = "Загрузите фото QR-кода из исходного приглашения или нового приглашения.";
+
+"vm_sync_decrypt_zero_live_fmt" = "Ретранслятор вернул %@ зашифрованных конвертов, но расшифровано 0 для этой личности (%@…). Обычно это значит, что восстановлена другая фраза/другой отпечаток, чем у создателя этих чатов.";
+
+"vm_sync_no_relay_history_fmt" = "Ни один ретранслятор не вернул историю для этой личности (%@…). Если вы ждали старые чаты, проверьте, что ввели те же 6 слов, и что на ретрансляторе включён RELAY_HISTORY_DAYS.";
+
+"vm_sync_history_disabled_new_device" = "История сообщений на ретрансляторе пока недоступна (historyDays=0). Задайте RELAY_HISTORY_DAYS на ретрансляторе, чтобы можно было восстановиться на новом устройстве.";
+
+"vm_sync_history_disabled_relay" = "История на этом ретрансляторе отключена (historyDays=0).";
+
+"vm_sync_history_zero_envelopes_fmt" = "История включена (historyDays=%@), но для этой личности (%@…) вернулось 0 конвертов. Обычно это другая фраза/отпечаток, чем у создателя чатов.";
+
+"vm_sync_history_decrypt_zero_fmt" = "История вернула %@ конвертов (historyDays=%@), но расшифровано 0 для этой личности (%@…). Чаще всего: неверная фраза или нет ключей собеседников для старых сообщений.";
+
+"vm_sync_history_load_failed_fmt" = "Не удалось загрузить историю с ретранслятора (%@). Потяните для обновления и попробуйте снова.";
+
+"vm_invite_unreachable" = "Приглашение загружено, но ни один ретранслятор из него недоступен в этой сети.";
+
+"vm_invite_loaded_primary_fmt" = "Приглашение загружено. Основной ретранслятор: %@";
+
+"vm_setup_passphrase_first" = "Сначала задайте секретную фразу.";
+"vm_choose_burashka_first" = "Сначала выберите burashka.png.";
+"vm_device_keys_missing" = "Ключи устройства отсутствуют. Нужна переустановка или сброс.";
+
+"vm_error_display_name_required" = "Введите отображаемое имя";
+"vm_error_username_rules" = "Имя пользователя: 3–32 символа — буквы, цифры, подчёркивания";
+"vm_error_password_short" = "Пароль должен быть не короче 8 символов";
+"vm_error_password_long" = "Пароль слишком длинный";
+"vm_error_not_signed_in" = "Вы не вошли";
+"vm_error_no_local_account" = "Нет локальной учётной записи";
+"vm_unlock_username_mismatch" = "Это имя не совпадает с PIN, сохранённым в этом приложении. Введите имя, которое создавали здесь, или выйдите и используйте Настройки → Стереть ключи устройства и токен.";
+"vm_unlock_wrong_password" = "Неверный пароль. Попробуйте снова или выйдите и используйте Настройки → Стереть ключи устройства и токен, чтобы убрать сохранённый вход на этом телефоне.";
+
+"vm_dm_bg_too_large" = "Фоновое изображение слишком большое для локального хранилища на этом устройстве.";
+"vm_group_bg_owner_only" = "Менять фон чата может только владелец группы.";
+"vm_group_bg_remote_unsupported" = "Ретранслятор не поддерживает удалённые вложения; нельзя синхронизировать фон группы.";
+"vm_image_too_large_mib_fmt" = "Изображение слишком большое (макс. %@ МиБ)";
+"vm_group_bg_no_others" = "Нет других участников, с кем поделиться фоном.";
+"vm_encrypted_image_relay_limit" = "Зашифрованное изображение превышает лимит ретранслятора; выберите файл меньше.";
+"vm_group_bg_clear_owner_only" = "Сбрасывать фон чата может только владелец группы.";
+
+"vm_err_unknown_channel" = "Неизвестный канал";
+"vm_err_no_recipients" = "Нет получателей";
+"vm_err_group_send_none" = "Не удалось отправить ни одному участнику группы";
+"vm_warn_partial_group_send_fmt" = "Отправлено %@ из %@ участников (у части нет ключей)";
+
+"vm_call_need_livekit" = "Для звонков на ретрансляторе нужен LiveKit (livekitUrl).";
+"vm_call_select_chat" = "Откройте чат, чтобы начать звонок.";
+
+"vm_attachment_too_large_mb_fmt" = "Вложение слишком большое (макс. %@ МБ)";
+"vm_relay_url_missing" = "Не указан URL ретранслятора";
+"vm_encrypted_attach_relay_limit" = "Зашифрованное вложение превышает лимит ретранслятора; попробуйте файл меньше.";
+"vm_message_too_large_remote_meta" = "Сообщение слишком большое (метаданные вложения + подпись)";
+"vm_message_too_large_file_caption" = "Сообщение слишком большое (вложение + подпись)";
+
+"vm_group_no_owner" = "У этой группы не найден владелец в данных";
+"vm_group_rename_owner_only" = "Переименовать может только владелец группы";
+"vm_group_delete_owner_only" = "Удалить может только владелец группы";
+"vm_cannot_leave_dm" = "Нельзя покинуть личный чат";
+"vm_transfer_before_leave" = "Передайте владение, прежде чем выходить";
+"vm_group_add_owner_only" = "Добавлять участников может только владелец группы";
+"vm_group_add_duplicate" = "Выберите того, кого ещё нет в группе";
+"vm_group_peer_unknown_hint" = "Неизвестный контакт — откройте приложение на другом устройстве и обновите список участников";
+"vm_group_remove_owner_only" = "Удалять участников может только владелец группы";
+"vm_transfer_before_remove_owner" = "Передайте владение, прежде чем удалять владельца";
+"vm_group_peer_not_member" = "Этого участника нет в группе";
+"vm_transfer_owner_only" = "Передавать владение может только владелец группы";
+"vm_transfer_pick_member" = "Выберите другого участника";
+"vm_display_name_empty" = "Отображаемое имя не может быть пустым";
+"save_photo" = "Сохранить";
+"photo_saved" = "Сохранено в «Фото»";
+"photo_save_failed" = "Не удалось сохранить в «Фото»";
+"copy_message" = "Копировать";

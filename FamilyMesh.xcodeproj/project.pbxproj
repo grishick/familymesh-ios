@@ -1,0 +1,774 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7D5F850A2F89B70000D26907 /* Sodium in Frameworks */ = {isa = PBXBuildFile; productRef = SPD1 /* Sodium */; };
+		7D5F850B2F89B70000D26907 /* CryptoSwift in Frameworks */ = {isa = PBXBuildFile; productRef = SPD2 /* CryptoSwift */; };
+		7E5F85052F89B70000D26905 /* LiveKit in Frameworks */ = {isa = PBXBuildFile; productRef = SPD3 /* LiveKit */; };
+		7D5F850C2F89B70000D26908 /* SQLCipher in Frameworks */ = {isa = PBXBuildFile; productRef = SPD4 /* SQLCipher */; };
+		7E5F85032F89B70000D26903 /* LiveKitCallUIKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR3K /* LiveKitCallUIKit.swift */; };
+		BF3M /* FamilyMeshCallKitAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR3M /* FamilyMeshCallKitAdapter.swift */; };
+		BF3R /* IncomingCallRingtone.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR3R /* IncomingCallRingtone.swift */; };
+		BF01 /* FamilyMeshApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR01 /* FamilyMeshApp.swift */; };
+		BF01A /* AppNotificationCleaner.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR01A /* AppNotificationCleaner.swift */; };
+		BF02 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR02 /* ContentView.swift */; };
+		BF04 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR04 /* LoginView.swift */; };
+		BF05 /* ChatsHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR05 /* ChatsHomeView.swift */; };
+		BF06 /* SettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR06 /* SettingsSheet.swift */; };
+		BF07 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR07 /* AppViewModel.swift */; };
+		BF08 /* AppVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR08 /* AppVersion.swift */; };
+		BF09 /* MessengerTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR09 /* MessengerTheme.swift */; };
+		BF0A /* DeviceIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0A /* DeviceIdentity.swift */; };
+		BF0B /* IdentityStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0B /* IdentityStore.swift */; };
+		BF0C /* RelayConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0C /* RelayConfig.swift */; };
+		BF0D /* RelayClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0D /* RelayClient.swift */; };
+		BF0E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FR0E /* Assets.xcassets */; };
+		BF0F /* AppPaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0F /* AppPaths.swift */; };
+		BF10 /* Base64KeyMaterial.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR10 /* Base64KeyMaterial.swift */; };
+		BF11 /* SessionTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR11 /* SessionTypes.swift */; };
+		BF12 /* LocalStateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR12 /* LocalStateStore.swift */; };
+		BF13 /* JsonStores.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR13 /* JsonStores.swift */; };
+		BF14 /* SessionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR14 /* SessionEngine.swift */; };
+		BF15 /* WirePayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR15 /* WirePayload.swift */; };
+		BF16 /* UiChatModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR16 /* UiChatModels.swift */; };
+		BF17 /* MessageSyncProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR17 /* MessageSyncProcessor.swift */; };
+		BF40 /* CallLogStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR40 /* CallLogStore.swift */; };
+		BF41 /* CallHistorySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR41 /* CallHistorySheet.swift */; };
+		BF50 /* ThreatMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR50 /* ThreatMode.swift */; };
+		BF51 /* MasterKeyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR51 /* MasterKeyStore.swift */; };
+		BF52 /* EncryptedFileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR52 /* EncryptedFileStore.swift */; };
+		BF53 /* FeralLockViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR53 /* FeralLockViews.swift */; };
+		BF54 /* SidecarTransition.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR54 /* SidecarTransition.swift */; };
+		BF55 /* ThreatModeTransitionMarker.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR55 /* ThreatModeTransitionMarker.swift */; };
+		BF56 /* TransitionBackup.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR56 /* TransitionBackup.swift */; };
+		BF58 /* GroupOwnershipTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR58 /* GroupOwnershipTransfer.swift */; };
+		BFLK01 /* LiveKitReachability.swift in Sources */ = {isa = PBXBuildFile; fileRef = FRLK01 /* LiveKitReachability.swift */; };
+		BFLK02 /* LiveKitSDKReachability.swift in Sources */ = {isa = PBXBuildFile; fileRef = FRLK02 /* LiveKitSDKReachability.swift */; };
+		BFRC01 /* OutgoingCallRingback.swift in Sources */ = {isa = PBXBuildFile; fileRef = FRRC01 /* OutgoingCallRingback.swift */; };
+		BFT01 /* ThreatModeDatabaseTransitionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FRT01 /* ThreatModeDatabaseTransitionTests.swift */; };
+		BFT03 /* WirePayloadCallLiveKitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FRT03 /* WirePayloadCallLiveKitTests.swift */; };
+		BFT05 /* RelayClientReachabilityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FRT05 /* RelayClientReachabilityTests.swift */; };
+		BFT07 /* GroupOwnershipTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR58 /* GroupOwnershipTransfer.swift */; };
+		BFT08 /* GroupOwnershipTransferTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FRT08 /* GroupOwnershipTransferTests.swift */; };
+		BFT06 /* LiveKitReachability.swift in Sources */ = {isa = PBXBuildFile; fileRef = FRLK01 /* LiveKitReachability.swift */; };
+		BFT04 /* WirePayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR15 /* WirePayload.swift */; };
+		BFT02 /* SQLCipher in Frameworks */ = {isa = PBXBuildFile; productRef = SPD4 /* SQLCipher */; };
+		BF18 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR18 /* OnboardingView.swift */; };
+		BF19 /* UnlockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR19 /* UnlockView.swift */; };
+		BF1A /* PasswordHasher.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR1A /* PasswordHasher.swift */; };
+		BF1B /* LocalAccountStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR1B /* LocalAccountStore.swift */; };
+		BF1C /* ProfileImageCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR1C /* ProfileImageCodec.swift */; };
+		BF1D /* Bip39EnglishWordlist.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR1D /* Bip39EnglishWordlist.swift */; };
+		BF1E /* MnemonicDerivation.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR1E /* MnemonicDerivation.swift */; };
+		BF20 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR21 /* AppDelegate.swift */; };
+		BF22 /* RelayDirectory.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR23 /* RelayDirectory.swift */; };
+		BF24 /* PasswordFieldWithReveal.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR24 /* PasswordFieldWithReveal.swift */; };
+		BF25 /* BurashkaInvite.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR25 /* BurashkaInvite.swift */; };
+		BF26 /* DataUrlImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR26 /* DataUrlImageView.swift */; };
+		BF28 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = VG01 /* Localizable.strings */; };
+		BF29 /* LocalizationSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR2B /* LocalizationSupport.swift */; };
+		RTB_silent_ring_wav /* silent_ring.wav in Resources */ = {isa = PBXBuildFile; fileRef = RT_silent_ring_wav /* silent_ring.wav */; };
+		RTB_harbor_swing_mp3 /* harbor_swing.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = RT_harbor_swing_mp3 /* harbor_swing.mp3 */; };
+		RTB_high_street_jump_mp3 /* high_street_jump.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = RT_high_street_jump_mp3 /* high_street_jump.mp3 */; };
+		RTB_soundreality_phone_mp3 /* soundreality_phone.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = RT_soundreality_phone_mp3 /* soundreality_phone.mp3 */; };
+		RTB_pack_023_mp3 /* pack_023.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = RT_pack_023_mp3 /* pack_023.mp3 */; };
+		RTB_pack_029_mp3 /* pack_029.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = RT_pack_029_mp3 /* pack_029.mp3 */; };
+		RTB_pack_030_mp3 /* pack_030.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = RT_pack_030_mp3 /* pack_030.mp3 */; };
+		RTB_pack_031_mp3 /* pack_031.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = RT_pack_031_mp3 /* pack_031.mp3 */; };
+		RTB_pack_037_mp3 /* pack_037.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = RT_pack_037_mp3 /* pack_037.mp3 */; };
+		RTB_pack_088_mp3 /* pack_088.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = RT_pack_088_mp3 /* pack_088.mp3 */; };
+		RTB_pack_091_mp3 /* pack_091.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = RT_pack_091_mp3 /* pack_091.mp3 */; };
+		RTB_clean_mobile_tone_454836_mp3 /* clean_mobile_tone_454836.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = RT_clean_mobile_tone_454836_mp3 /* clean_mobile_tone_454836.mp3 */; };
+		RTB_cutilatk_ringtone_4_387502_mp3 /* cutilatk_ringtone_4_387502.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = RT_cutilatk_ringtone_4_387502_mp3 /* cutilatk_ringtone_4_387502.mp3 */; };
+		RTB_liecio_classic_ring_mp3 /* liecio_classic_ring.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = RT_liecio_classic_ring_mp3 /* liecio_classic_ring.mp3 */; };
+		RTB_midnight_on_the_ballroom_floor_mp3 /* midnight_on_the_ballroom_floor.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = RT_midnight_on_the_ballroom_floor_mp3 /* midnight_on_the_ballroom_floor.mp3 */; };
+		RTB_tomcat_night_out_mp3 /* tomcat_night_out.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = RT_tomcat_night_out_mp3 /* tomcat_night_out.mp3 */; };
+
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		FA00 /* Che.Burhashka.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Che.Burhashka.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAT0 /* FamilyMeshTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FamilyMeshTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FR01 /* FamilyMeshApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FamilyMeshApp.swift; sourceTree = "<group>"; };
+		FR01A /* AppNotificationCleaner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppNotificationCleaner.swift; sourceTree = "<group>"; };
+		FR02 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FR04 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		FR05 /* ChatsHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatsHomeView.swift; sourceTree = "<group>"; };
+		FR06 /* SettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsSheet.swift; sourceTree = "<group>"; };
+		FR07 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		FR08 /* AppVersion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppVersion.swift; sourceTree = "<group>"; };
+		FR09 /* MessengerTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessengerTheme.swift; sourceTree = "<group>"; };
+		FR0A /* DeviceIdentity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceIdentity.swift; sourceTree = "<group>"; };
+		FR0B /* IdentityStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityStore.swift; sourceTree = "<group>"; };
+		FR0C /* RelayConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayConfig.swift; sourceTree = "<group>"; };
+		FR0D /* RelayClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayClient.swift; sourceTree = "<group>"; };
+		FR0E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FR0F /* AppPaths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPaths.swift; sourceTree = "<group>"; };
+		FR10 /* Base64KeyMaterial.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Base64KeyMaterial.swift; sourceTree = "<group>"; };
+		FR11 /* SessionTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionTypes.swift; sourceTree = "<group>"; };
+		FR12 /* LocalStateStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalStateStore.swift; sourceTree = "<group>"; };
+		FR13 /* JsonStores.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JsonStores.swift; sourceTree = "<group>"; };
+		FR14 /* SessionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionEngine.swift; sourceTree = "<group>"; };
+		FR15 /* WirePayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WirePayload.swift; sourceTree = "<group>"; };
+		FR16 /* UiChatModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UiChatModels.swift; sourceTree = "<group>"; };
+		FR17 /* MessageSyncProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageSyncProcessor.swift; sourceTree = "<group>"; };
+		FR40 /* CallLogStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallLogStore.swift; sourceTree = "<group>"; };
+		FR41 /* CallHistorySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallHistorySheet.swift; sourceTree = "<group>"; };
+		FR50 /* ThreatMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThreatMode.swift; sourceTree = "<group>"; };
+		FR51 /* MasterKeyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MasterKeyStore.swift; sourceTree = "<group>"; };
+		FR52 /* EncryptedFileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EncryptedFileStore.swift; sourceTree = "<group>"; };
+		FR53 /* FeralLockViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeralLockViews.swift; sourceTree = "<group>"; };
+		FR54 /* SidecarTransition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidecarTransition.swift; sourceTree = "<group>"; };
+		FR55 /* ThreatModeTransitionMarker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThreatModeTransitionMarker.swift; sourceTree = "<group>"; };
+		FR56 /* TransitionBackup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransitionBackup.swift; sourceTree = "<group>"; };
+		FR57 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FR58 /* GroupOwnershipTransfer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupOwnershipTransfer.swift; sourceTree = "<group>"; };
+		FRLK01 /* LiveKitReachability.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveKitReachability.swift; sourceTree = "<group>"; };
+		FRLK02 /* LiveKitSDKReachability.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveKitSDKReachability.swift; sourceTree = "<group>"; };
+		FRRC01 /* OutgoingCallRingback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutgoingCallRingback.swift; sourceTree = "<group>"; };
+		FRT01 /* ThreatModeDatabaseTransitionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThreatModeDatabaseTransitionTests.swift; sourceTree = "<group>"; };
+		FRT03 /* WirePayloadCallLiveKitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WirePayloadCallLiveKitTests.swift; sourceTree = "<group>"; };
+		FRT05 /* RelayClientReachabilityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayClientReachabilityTests.swift; sourceTree = "<group>"; };
+		FRT08 /* GroupOwnershipTransferTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupOwnershipTransferTests.swift; sourceTree = "<group>"; };
+		FR18 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		FR19 /* UnlockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnlockView.swift; sourceTree = "<group>"; };
+		FR1A /* PasswordHasher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordHasher.swift; sourceTree = "<group>"; };
+		FR1B /* LocalAccountStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalAccountStore.swift; sourceTree = "<group>"; };
+		FR1C /* ProfileImageCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileImageCodec.swift; sourceTree = "<group>"; };
+		FR1D /* Bip39EnglishWordlist.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bip39EnglishWordlist.swift; sourceTree = "<group>"; };
+		FR1E /* MnemonicDerivation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MnemonicDerivation.swift; sourceTree = "<group>"; };
+		FR20 /* FamilyMesh.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FamilyMesh.entitlements; sourceTree = "<group>"; };
+		FR21 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		FR22 /* FamilyMeshRelease.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FamilyMeshRelease.entitlements; sourceTree = "<group>"; };
+		FR23 /* RelayDirectory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayDirectory.swift; sourceTree = "<group>"; };
+		FR24 /* PasswordFieldWithReveal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordFieldWithReveal.swift; sourceTree = "<group>"; };
+		FR25 /* BurashkaInvite.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BurashkaInvite.swift; sourceTree = "<group>"; };
+		FR26 /* DataUrlImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataUrlImageView.swift; sourceTree = "<group>"; };
+		FR29 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		FR2A /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Localizable.strings; sourceTree = "<group>"; };
+		FR2B /* LocalizationSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizationSupport.swift; sourceTree = "<group>"; };
+		FR3K /* LiveKitCallUIKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveKitCallUIKit.swift; sourceTree = "<group>"; };
+		FR3M /* FamilyMeshCallKitAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FamilyMeshCallKitAdapter.swift; sourceTree = "<group>"; };
+		FR3R /* IncomingCallRingtone.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IncomingCallRingtone.swift; sourceTree = "<group>"; };
+		RT_silent_ring_wav /* silent_ring.wav */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ringtones/silent_ring.wav; sourceTree = "<group>"; };
+		RT_harbor_swing_mp3 /* harbor_swing.mp3 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ringtones/harbor_swing.mp3; sourceTree = "<group>"; };
+		RT_high_street_jump_mp3 /* high_street_jump.mp3 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ringtones/high_street_jump.mp3; sourceTree = "<group>"; };
+		RT_soundreality_phone_mp3 /* soundreality_phone.mp3 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ringtones/soundreality_phone.mp3; sourceTree = "<group>"; };
+		RT_pack_023_mp3 /* pack_023.mp3 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ringtones/pack_023.mp3; sourceTree = "<group>"; };
+		RT_pack_029_mp3 /* pack_029.mp3 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ringtones/pack_029.mp3; sourceTree = "<group>"; };
+		RT_pack_030_mp3 /* pack_030.mp3 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ringtones/pack_030.mp3; sourceTree = "<group>"; };
+		RT_pack_031_mp3 /* pack_031.mp3 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ringtones/pack_031.mp3; sourceTree = "<group>"; };
+		RT_pack_037_mp3 /* pack_037.mp3 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ringtones/pack_037.mp3; sourceTree = "<group>"; };
+		RT_pack_088_mp3 /* pack_088.mp3 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ringtones/pack_088.mp3; sourceTree = "<group>"; };
+		RT_pack_091_mp3 /* pack_091.mp3 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ringtones/pack_091.mp3; sourceTree = "<group>"; };
+		RT_clean_mobile_tone_454836_mp3 /* clean_mobile_tone_454836.mp3 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ringtones/clean_mobile_tone_454836.mp3; sourceTree = "<group>"; };
+		RT_cutilatk_ringtone_4_387502_mp3 /* cutilatk_ringtone_4_387502.mp3 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ringtones/cutilatk_ringtone_4_387502.mp3; sourceTree = "<group>"; };
+		RT_liecio_classic_ring_mp3 /* liecio_classic_ring.mp3 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ringtones/liecio_classic_ring.mp3; sourceTree = "<group>"; };
+		RT_midnight_on_the_ballroom_floor_mp3 /* midnight_on_the_ballroom_floor.mp3 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ringtones/midnight_on_the_ballroom_floor.mp3; sourceTree = "<group>"; };
+		RT_tomcat_night_out_mp3 /* tomcat_night_out.mp3 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ringtones/tomcat_night_out.mp3; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXContainerItemProxy section */
+		CP01 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = PR01 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = NT01;
+			remoteInfo = FamilyMesh;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FFW1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7E5F85052F89B70000D26905 /* LiveKit in Frameworks */,
+				7D5F850B2F89B70000D26907 /* CryptoSwift in Frameworks */,
+				7D5F850A2F89B70000D26907 /* Sodium in Frameworks */,
+				7D5F850C2F89B70000D26908 /* SQLCipher in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FFW2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BFT02 /* SQLCipher in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G000 = {
+			isa = PBXGroup;
+			children = (
+				G001 /* FamilyMesh */,
+				G003 /* FamilyMeshTests */,
+				G002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G001 /* FamilyMesh */ = {
+			isa = PBXGroup;
+			children = (
+				FR01 /* FamilyMeshApp.swift */,
+				FR2B /* LocalizationSupport.swift */,
+				FR21 /* AppDelegate.swift */,
+				FR01A /* AppNotificationCleaner.swift */,
+				FR02 /* ContentView.swift */,
+				FR04 /* LoginView.swift */,
+				FR25 /* BurashkaInvite.swift */,
+				FR05 /* ChatsHomeView.swift */,
+				FR06 /* SettingsSheet.swift */,
+				FR07 /* AppViewModel.swift */,
+				FR08 /* AppVersion.swift */,
+				FR09 /* MessengerTheme.swift */,
+				FR0A /* DeviceIdentity.swift */,
+				FR0B /* IdentityStore.swift */,
+				FR0C /* RelayConfig.swift */,
+				FR0D /* RelayClient.swift */,
+				FRLK01 /* LiveKitReachability.swift */,
+				FRLK02 /* LiveKitSDKReachability.swift */,
+				FRRC01 /* OutgoingCallRingback.swift */,
+				FR23 /* RelayDirectory.swift */,
+				FR0F /* AppPaths.swift */,
+				FR10 /* Base64KeyMaterial.swift */,
+				FR11 /* SessionTypes.swift */,
+				FR12 /* LocalStateStore.swift */,
+				FR13 /* JsonStores.swift */,
+				FR14 /* SessionEngine.swift */,
+				FR15 /* WirePayload.swift */,
+				FR16 /* UiChatModels.swift */,
+				FR17 /* MessageSyncProcessor.swift */,
+				FR40 /* CallLogStore.swift */,
+				FR41 /* CallHistorySheet.swift */,
+				FR3K /* LiveKitCallUIKit.swift */,
+				FR3M /* FamilyMeshCallKitAdapter.swift */,
+				FR3R /* IncomingCallRingtone.swift */,
+				RT_tomcat_night_out_mp3 /* tomcat_night_out.mp3 */,
+				RT_midnight_on_the_ballroom_floor_mp3 /* midnight_on_the_ballroom_floor.mp3 */,
+				RT_liecio_classic_ring_mp3 /* liecio_classic_ring.mp3 */,
+				RT_cutilatk_ringtone_4_387502_mp3 /* cutilatk_ringtone_4_387502.mp3 */,
+				RT_clean_mobile_tone_454836_mp3 /* clean_mobile_tone_454836.mp3 */,
+				RT_pack_091_mp3 /* pack_091.mp3 */,
+				RT_pack_088_mp3 /* pack_088.mp3 */,
+				RT_pack_037_mp3 /* pack_037.mp3 */,
+				RT_pack_031_mp3 /* pack_031.mp3 */,
+				RT_pack_030_mp3 /* pack_030.mp3 */,
+				RT_pack_029_mp3 /* pack_029.mp3 */,
+				RT_pack_023_mp3 /* pack_023.mp3 */,
+				RT_soundreality_phone_mp3 /* soundreality_phone.mp3 */,
+				RT_high_street_jump_mp3 /* high_street_jump.mp3 */,
+				RT_harbor_swing_mp3 /* harbor_swing.mp3 */,
+				RT_silent_ring_wav /* silent_ring.wav */,
+				FR18 /* OnboardingView.swift */,
+				FR26 /* DataUrlImageView.swift */,
+				FR19 /* UnlockView.swift */,
+				FR24 /* PasswordFieldWithReveal.swift */,
+				FR1A /* PasswordHasher.swift */,
+				FR1B /* LocalAccountStore.swift */,
+				FR50 /* ThreatMode.swift */,
+				FR51 /* MasterKeyStore.swift */,
+				FR52 /* EncryptedFileStore.swift */,
+				FR53 /* FeralLockViews.swift */,
+				FR54 /* SidecarTransition.swift */,
+				FR55 /* ThreatModeTransitionMarker.swift */,
+				FR56 /* TransitionBackup.swift */,
+				FR58 /* GroupOwnershipTransfer.swift */,
+				FR57 /* Info.plist */,
+				FR1C /* ProfileImageCodec.swift */,
+				FR1D /* Bip39EnglishWordlist.swift */,
+				FR1E /* MnemonicDerivation.swift */,
+				VG01 /* Localizable.strings */,
+				FR0E /* Assets.xcassets */,
+				FR20 /* FamilyMesh.entitlements */,
+				FR22 /* FamilyMeshRelease.entitlements */,
+			);
+			path = FamilyMesh;
+			sourceTree = "<group>";
+		};
+		G002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FA00 /* Che.Burhashka.app */,
+				FAT0 /* FamilyMeshTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G003 /* FamilyMeshTests */ = {
+			isa = PBXGroup;
+			children = (
+				FRT01 /* ThreatModeDatabaseTransitionTests.swift */,
+				FRT03 /* WirePayloadCallLiveKitTests.swift */,
+				FRT05 /* RelayClientReachabilityTests.swift */,
+				FRT08 /* GroupOwnershipTransferTests.swift */,
+			);
+			path = FamilyMeshTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		NT01 /* FamilyMesh */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BCL2 /* Build configuration list for PBXNativeTarget "FamilyMesh" */;
+			buildPhases = (
+				SRC1 /* Sources */,
+				FFW1 /* Frameworks */,
+				RES1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FamilyMesh;
+			packageProductDependencies = (
+				SPD1 /* Sodium */,
+				SPD2 /* CryptoSwift */,
+				SPD3 /* LiveKit */,
+				SPD4 /* SQLCipher */,
+			);
+			productName = FamilyMesh;
+			productReference = FA00 /* Che.Burhashka.app */;
+			productType = "com.apple.product-type.application";
+		};
+		NT02 /* FamilyMeshTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BCL3 /* Build configuration list for PBXNativeTarget "FamilyMeshTests" */;
+			buildPhases = (
+				SRC2 /* Sources */,
+				FFW2 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				TD01 /* PBXTargetDependency */,
+			);
+			name = FamilyMeshTests;
+			packageProductDependencies = (
+				SPD4 /* SQLCipher */,
+			);
+			productName = FamilyMeshTests;
+			productReference = FAT0 /* FamilyMeshTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PR01 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					NT01 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					NT02 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = NT01;
+					};
+				};
+			};
+			buildConfigurationList = BCL1 /* Build configuration list for PBXProject "FamilyMesh" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ru,
+			);
+			mainGroup = G000;
+			packageReferences = (
+				SPR1 /* XCRemoteSwiftPackageReference "swift-sodium" */,
+				SPR2 /* XCRemoteSwiftPackageReference "CryptoSwift" */,
+				SPR3 /* XCRemoteSwiftPackageReference "client-sdk-swift" */,
+				SPR4 /* XCRemoteSwiftPackageReference "SQLCipher.swift" */,
+			);
+			productRefGroup = G002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				NT01 /* FamilyMesh */,
+				NT02 /* FamilyMeshTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		RES1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF28 /* Localizable.strings in Resources */,
+				BF0E /* Assets.xcassets in Resources */,
+				RTB_silent_ring_wav /* silent_ring.wav in Resources */,
+				RTB_harbor_swing_mp3 /* harbor_swing.mp3 in Resources */,
+				RTB_high_street_jump_mp3 /* high_street_jump.mp3 in Resources */,
+				RTB_soundreality_phone_mp3 /* soundreality_phone.mp3 in Resources */,
+				RTB_pack_023_mp3 /* pack_023.mp3 in Resources */,
+				RTB_pack_029_mp3 /* pack_029.mp3 in Resources */,
+				RTB_pack_030_mp3 /* pack_030.mp3 in Resources */,
+				RTB_pack_031_mp3 /* pack_031.mp3 in Resources */,
+				RTB_pack_037_mp3 /* pack_037.mp3 in Resources */,
+				RTB_pack_088_mp3 /* pack_088.mp3 in Resources */,
+				RTB_pack_091_mp3 /* pack_091.mp3 in Resources */,
+				RTB_clean_mobile_tone_454836_mp3 /* clean_mobile_tone_454836.mp3 in Resources */,
+				RTB_cutilatk_ringtone_4_387502_mp3 /* cutilatk_ringtone_4_387502.mp3 in Resources */,
+				RTB_liecio_classic_ring_mp3 /* liecio_classic_ring.mp3 in Resources */,
+				RTB_midnight_on_the_ballroom_floor_mp3 /* midnight_on_the_ballroom_floor.mp3 in Resources */,
+				RTB_tomcat_night_out_mp3 /* tomcat_night_out.mp3 in Resources */,
+
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		SRC1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF01 /* FamilyMeshApp.swift in Sources */,
+				BF29 /* LocalizationSupport.swift in Sources */,
+				BF20 /* AppDelegate.swift in Sources */,
+				BF01A /* AppNotificationCleaner.swift in Sources */,
+				BF02 /* ContentView.swift in Sources */,
+				BF04 /* LoginView.swift in Sources */,
+				BF25 /* BurashkaInvite.swift in Sources */,
+				BF05 /* ChatsHomeView.swift in Sources */,
+				BF06 /* SettingsSheet.swift in Sources */,
+				BF07 /* AppViewModel.swift in Sources */,
+				BF08 /* AppVersion.swift in Sources */,
+				BF09 /* MessengerTheme.swift in Sources */,
+				BF0A /* DeviceIdentity.swift in Sources */,
+				BF0B /* IdentityStore.swift in Sources */,
+				BF0C /* RelayConfig.swift in Sources */,
+				BF0D /* RelayClient.swift in Sources */,
+				BFLK01 /* LiveKitReachability.swift in Sources */,
+				BFLK02 /* LiveKitSDKReachability.swift in Sources */,
+				BFRC01 /* OutgoingCallRingback.swift in Sources */,
+				BF22 /* RelayDirectory.swift in Sources */,
+				BF0F /* AppPaths.swift in Sources */,
+				BF10 /* Base64KeyMaterial.swift in Sources */,
+				BF11 /* SessionTypes.swift in Sources */,
+				BF12 /* LocalStateStore.swift in Sources */,
+				BF13 /* JsonStores.swift in Sources */,
+				BF14 /* SessionEngine.swift in Sources */,
+				BF15 /* WirePayload.swift in Sources */,
+				BF16 /* UiChatModels.swift in Sources */,
+				BF17 /* MessageSyncProcessor.swift in Sources */,
+				BF40 /* CallLogStore.swift in Sources */,
+				BF41 /* CallHistorySheet.swift in Sources */,
+				7E5F85032F89B70000D26903 /* LiveKitCallUIKit.swift in Sources */,
+				BF3M /* FamilyMeshCallKitAdapter.swift in Sources */,
+				BF3R /* IncomingCallRingtone.swift in Sources */,
+				BF18 /* OnboardingView.swift in Sources */,
+				BF26 /* DataUrlImageView.swift in Sources */,
+				BF19 /* UnlockView.swift in Sources */,
+				BF24 /* PasswordFieldWithReveal.swift in Sources */,
+				BF1A /* PasswordHasher.swift in Sources */,
+				BF1B /* LocalAccountStore.swift in Sources */,
+				BF50 /* ThreatMode.swift in Sources */,
+				BF51 /* MasterKeyStore.swift in Sources */,
+				BF52 /* EncryptedFileStore.swift in Sources */,
+				BF53 /* FeralLockViews.swift in Sources */,
+				BF54 /* SidecarTransition.swift in Sources */,
+				BF55 /* ThreatModeTransitionMarker.swift in Sources */,
+				BF56 /* TransitionBackup.swift in Sources */,
+				BF58 /* GroupOwnershipTransfer.swift in Sources */,
+				BF1C /* ProfileImageCodec.swift in Sources */,
+				BF1D /* Bip39EnglishWordlist.swift in Sources */,
+				BF1E /* MnemonicDerivation.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		SRC2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BFT01 /* ThreatModeDatabaseTransitionTests.swift in Sources */,
+				BFT03 /* WirePayloadCallLiveKitTests.swift in Sources */,
+				BFT05 /* RelayClientReachabilityTests.swift in Sources */,
+				BFT07 /* GroupOwnershipTransfer.swift in Sources */,
+				BFT08 /* GroupOwnershipTransferTests.swift in Sources */,
+				BFT06 /* LiveKitReachability.swift in Sources */,
+				BFT04 /* WirePayload.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		TD01 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = NT01 /* FamilyMesh */;
+			targetProxy = CP01 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		VG01 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FR29 /* en */,
+				FR2A /* ru */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		BC01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BC02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BC03 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FamilyMesh/FamilyMesh.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 120;
+				DEVELOPMENT_TEAM = UYQDLELD5G;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FamilyMesh/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.44;
+				OTHER_SWIFT_FLAGS = "$(inherited) -Xcc -DSQLITE_HAS_CODEC";
+				PRODUCT_BUNDLE_IDENTIFIER = com.familymesh.ios;
+				PRODUCT_NAME = Che.Burhashka;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BC04 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FamilyMesh/FamilyMeshRelease.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 120;
+				DEVELOPMENT_TEAM = UYQDLELD5G;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FamilyMesh/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.44;
+				OTHER_SWIFT_FLAGS = "$(inherited) -Xcc -DSQLITE_HAS_CODEC";
+				PRODUCT_BUNDLE_IDENTIFIER = com.familymesh.ios;
+				PRODUCT_NAME = Che.Burhashka;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BC05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UYQDLELD5G;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -Xcc -DSQLITE_HAS_CODEC";
+				PRODUCT_BUNDLE_IDENTIFIER = com.familymesh.ios.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Che.Burhashka.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Che.Burhashka";
+			};
+			name = Debug;
+		};
+		BC06 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UYQDLELD5G;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -Xcc -DSQLITE_HAS_CODEC";
+				PRODUCT_BUNDLE_IDENTIFIER = com.familymesh.ios.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Che.Burhashka.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Che.Burhashka";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BCL1 /* Build configuration list for PBXProject "FamilyMesh" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC01 /* Debug */,
+				BC02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BCL2 /* Build configuration list for PBXNativeTarget "FamilyMesh" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC03 /* Debug */,
+				BC04 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BCL3 /* Build configuration list for PBXNativeTarget "FamilyMeshTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC05 /* Debug */,
+				BC06 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		SPR1 /* XCRemoteSwiftPackageReference "swift-sodium" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/jedisct1/swift-sodium.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.9.1;
+			};
+		};
+		SPR2 /* XCRemoteSwiftPackageReference "CryptoSwift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/krzyzanowskim/CryptoSwift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.8.0;
+			};
+		};
+		SPR3 /* XCRemoteSwiftPackageReference "client-sdk-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/livekit/client-sdk-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+		SPR4 /* XCRemoteSwiftPackageReference "SQLCipher.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sqlcipher/SQLCipher.swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.15.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		SPD1 /* Sodium */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = SPR1 /* XCRemoteSwiftPackageReference "swift-sodium" */;
+			productName = Sodium;
+		};
+		SPD2 /* CryptoSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = SPR2 /* XCRemoteSwiftPackageReference "CryptoSwift" */;
+			productName = CryptoSwift;
+		};
+		SPD3 /* LiveKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = SPR3 /* XCRemoteSwiftPackageReference "client-sdk-swift" */;
+			productName = LiveKit;
+		};
+		SPD4 /* SQLCipher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = SPR4 /* XCRemoteSwiftPackageReference "SQLCipher.swift" */;
+			productName = SQLCipher;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = PR01 /* Project object */;
+}
